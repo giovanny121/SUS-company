@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step Up Skills - Spécialistes en Électricité & Formation</title>
+    <meta name="description" content="Step Up Skills - Société spécialisée dans l'électricité, formation professionnelle et vente d'équipements électriques en RDC">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>STEP UP SKILLS</h1>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                <a href="#about" class="nav-link" data-fr="À Propos" data-en="About">À Propos</a>
+                <a href="#services" class="nav-link" data-fr="Services" data-en="Services">Services</a>
+                <a href="#gallery" class="nav-link" data-fr="Galerie" data-en="Gallery">Galerie</a>
+                <a href="#contact" class="nav-link" data-fr="Contact" data-en="Contact">Contact</a>
+                
+                <button class="language-toggle" id="language-toggle">
+                    <i class="fas fa-language"></i>
+                    <span id="lang-text">EN</span>
+                </button>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="hero-pattern"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span data-fr="STEP UP SKILLS" data-en="STEP UP SKILLS">STEP UP SKILLS</span>
+                </h1>
+                <h2 class="hero-subtitle" data-fr="Spécialistes en Électricité & Formation" data-en="Electrical & Training Specialists">
+                    Spécialistes en Électricité & Formation
+                </h2>
+                <p class="hero-description" data-fr="Une société spécialisée dans le domaine électrique, avec une expertise particulière dans les prestations de services ainsi que la formation professionnelle des ingénieurs et techniciens qui interviennent sur les réseaux électriques." data-en="A company specialized in the electrical field, with particular expertise in service provision as well as professional training of engineers and technicians working on electrical networks.">
+                    Une société spécialisée dans le domaine électrique, avec une expertise particulière dans les prestations de services ainsi que la formation professionnelle des ingénieurs et techniciens qui interviennent sur les réseaux électriques.
+                </p>
+                <button class="cta-button" onclick="scrollToSection('services')">
+                    <span data-fr="Découvrir nos services" data-en="Discover our services">Découvrir nos services</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            
+            <div class="hero-features">
+                <div class="feature-card">
+                    <div class="feature-icon red">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 data-fr="Services Techniques" data-en="Technical Services">Services Techniques</h3>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon blue">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 data-fr="Formation Pro" data-en="Professional Training">Formation Pro</h3>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon gray">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 data-fr="Excellence" data-en="Excellence">Excellence</h3>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-fr="Présentation de l'Entreprise" data-en="Company Presentation">Présentation de l'Entreprise</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description" data-fr="La Société Step Up Skills est une société spécialisée dans le domaine électrique, avec une expertise particulière dans les prestations de services ainsi que la formation professionnelle des ingénieurs et techniciens qui interviennent sur les réseaux électriques." data-en="Step Up Skills Company is a company specialized in the electrical field, with particular expertise in service provision as well as professional training of engineers and technicians working on electrical networks.">
+                        La Société Step Up Skills est une société spécialisée dans le domaine électrique, avec une expertise particulière dans les prestations de services ainsi que la formation professionnelle des ingénieurs et techniciens qui interviennent sur les réseaux électriques.
+                    </p>
+                    
+                    <p class="about-mission" data-fr="Nous croyons fermement que la performance passe par la maîtrise technique, et c'est dans cette optique que nous développons nos contenus et nos services." data-en="We firmly believe that performance comes through technical mastery, and it is with this in mind that we develop our content and services.">
+                        Nous croyons fermement que la performance passe par la maîtrise technique, et c'est dans cette optique que nous développons nos contenus et nos services.
+                    </p>
+
+                    <div class="about-cards">
+                        <div class="about-card red-border">
+                            <div class="card-icon red">
+                                <i class="fas fa-target"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3 data-fr="Objectifs" data-en="Objectives">Objectifs</h3>
+                                <p data-fr="Assurer des prestations techniques fiables et de haute précisions tout en garantissant la sécurité, la conformité et la performance du personnel ainsi que de leurs installations électriques." data-en="Ensure reliable and highly precise technical services while guaranteeing the safety, compliance and performance of personnel as well as their electrical installations.">
+                                    Assurer des prestations techniques fiables et de haute précisions tout en garantissant la sécurité, la conformité et la performance du personnel ainsi que de leurs installations électriques.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="about-card blue-border">
+                            <div class="card-icon blue">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <div class="card-content">
+                                <h3 data-fr="Vision" data-en="Vision">Vision</h3>
+                                <p data-fr="Faire de Step Up Skills sarl un acteur de référence dans le domaine de l'électricité et un leader reconnu en Afrique pour ses services électriques fiables, durables." data-en="Make Step Up Skills sarl a reference player in the field of electricity and a recognized leader in Africa for its reliable, sustainable electrical services.">
+                                    Faire de Step Up Skills sarl un acteur de référence dans le domaine de l'électricité et un leader reconnu en Afrique pour ses services électriques fiables, durables.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="ceo-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop" alt="Direction Step Up Skills" id="ceo-photo">
+                        <div class="image-badge">
+                            <i class="fas fa-circle status-dot"></i>
+                            <span data-fr="Direction" data-en="Management">Direction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="distinctions">
+                <h3 class="distinctions-title" data-fr="Ce qui nous distingue" data-en="What distinguishes us">Ce qui nous distingue</h3>
+                <div class="distinctions-grid">
+                    <div class="distinction-item">
+                        <div class="distinction-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="distinction-content">
+                            <span class="distinction-number">01</span>
+                            <p data-fr="Une solide expérience dans le domaine d'électricité" data-en="Solid experience in the field of electricity">Une solide expérience dans le domaine d'électricité</p>
+                        </div>
+                    </div>
+                    
+                    <div class="distinction-item">
+                        <div class="distinction-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="distinction-content">
+                            <span class="distinction-number">02</span>
+                            <p data-fr="Une culture de la qualité, de la sécurité et de l'excellence technique" data-en="A culture of quality, safety and technical excellence">Une culture de la qualité, de la sécurité et de l'excellence technique</p>
+                        </div>
+                    </div>
+                    
+                    <div class="distinction-item">
+                        <div class="distinction-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="distinction-content">
+                            <span class="distinction-number">03</span>
+                            <p data-fr="Une forte capacité d'adaptation aux demandes spécifiques" data-en="Strong ability to adapt to specific demands">Une forte capacité d'adaptation aux demandes spécifiques</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-fr="Nos Pôles d'Intervention" data-en="Our Areas of Intervention">Nos Pôles d'Intervention</h2>
+                <p class="section-subtitle" data-fr="Découvrez nos trois pôles d'expertise pour répondre à tous vos besoins électriques" data-en="Discover our three areas of expertise to meet all your electrical needs">Découvrez nos trois pôles d'expertise pour répondre à tous vos besoins électriques</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-header red-gradient">
+                        <div class="service-icon-container">
+                            <div class="service-icon red">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <span class="service-badge red">01</span>
+                        </div>
+                        <h3 class="service-title" data-fr="Services & Tests" data-en="Services & Tests">Services & Tests</h3>
+                        <p class="service-description" data-fr="Spécialisée dans les prestations de services techniques dans les domaines de l'électricité, de l'énergie et de l'industrie en général." data-en="Specialized in technical service provision in the fields of electricity, energy and industry in general.">
+                            Spécialisée dans les prestations de services techniques dans les domaines de l'électricité, de l'énergie et de l'industrie en général.
+                        </p>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-items">
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Jonction et terminaison des câbles MT & HT" data-en="Junction and termination of MT & HT cables">Jonction et terminaison des câbles MT & HT</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Pré-localisation et localisation des défauts" data-en="Pre-location and fault location">Pré-localisation et localisation des défauts</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Tests de diagnostic" data-en="Diagnostic tests">Tests de diagnostic</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Traçages et identification des câbles" data-en="Cable tracing and identification">Traçages et identification des câbles</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Installation compteurs à prépaiement" data-en="Prepaid meter installation">Installation compteurs à prépaiement</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Tests de transformateurs" data-en="Transformer testing">Tests de transformateurs</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Certification d'installations électriques" data-en="Electrical installation certification">Certification d'installations électriques</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header blue-gradient">
+                        <div class="service-icon-container">
+                            <div class="service-icon blue">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <span class="service-badge blue">02</span>
+                        </div>
+                        <h3 class="service-title" data-fr="Formation" data-en="Training">Formation</h3>
+                        <p class="service-description" data-fr="Formation des ingénieurs et techniciens dans le domaine du réseau électrique, visant l'adaptation des connaissances et l'amélioration des compétences." data-en="Training of engineers and technicians in the field of electrical networks, aimed at adapting knowledge and improving skills.">
+                            Formation des ingénieurs et techniciens dans le domaine du réseau électrique, visant l'adaptation des connaissances et l'amélioration des compétences.
+                        </p>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-items">
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Règlements et normes d'exploitation" data-en="Operating regulations and standards">Règlements et normes d'exploitation</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Électricité, santé & sécurité" data-en="Electricity, health & safety">Électricité, santé & sécurité</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Premiers soins" data-en="First aid">Premiers soins</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Jonction et terminaison des câbles" data-en="Cable junction and termination">Jonction et terminaison des câbles</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Travaux en hauteurs" data-en="Work at height">Travaux en hauteurs</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Sécurisation des compteurs" data-en="Meter security">Sécurisation des compteurs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header gray-gradient">
+                        <div class="service-icon-container">
+                            <div class="service-icon gray">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <span class="service-badge gray">03</span>
+                        </div>
+                        <h3 class="service-title" data-fr="Vente d'Équipements" data-en="Equipment Sales">Vente d'Équipements</h3>
+                        <p class="service-description" data-fr="Commercialisation des équipements électriques et électromécaniques ainsi que des matériels de sécurité et gestion des réseaux." data-en="Marketing of electrical and electromechanical equipment as well as security materials and network management.">
+                            Commercialisation des équipements électriques et électromécaniques ainsi que des matériels de sécurité et gestion des réseaux.
+                        </p>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-items">
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Équipements BT, MT et HT" data-en="LV, MV and HV equipment">Équipements BT, MT et HT</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Matériels de sécurité" data-en="Safety materials">Matériels de sécurité</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Solutions de gestion de réseaux" data-en="Network management solutions">Solutions de gestion de réseaux</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Équipements électromécaniques" data-en="Electromechanical equipment">Équipements électromécaniques</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Systèmes de protection" data-en="Protection systems">Systèmes de protection</span>
+                            </div>
+                            <div class="service-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-fr="Accessoires électriques" data-en="Electrical accessories">Accessoires électriques</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="services-footer">
+                <div class="service-status">
+                    <i class="fas fa-circle status-dot"></i>
+                    <span data-fr="Services disponibles 24h/7j" data-en="Services available 24/7">Services disponibles 24h/7j</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-fr="Galerie de nos Réalisations" data-en="Gallery of our Achievements">Galerie de nos Réalisations</h2>
+                <p class="section-subtitle" data-fr="Découvrez quelques-uns de nos projets et réalisations" data-en="Discover some of our projects and achievements">Découvrez quelques-uns de nos projets et réalisations</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&h=400&fit=crop', 'Installation HT')">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&h=400&fit=crop" alt="Installation électrique haute tension">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p data-fr="Voir en grand" data-en="View larger">Voir en grand</p>
+                        </div>
+                    </div>
+                    <div class="gallery-badge">01</div>
+                    <div class="gallery-info">
+                        <h3 data-fr="Installation HT" data-en="HV Installation">Installation HT</h3>
+                        <p><i class="fas fa-image"></i> <span data-fr="Projet réalisé" data-en="Completed project">Projet réalisé</span></p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openModal('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop', 'Formation Technique')">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" alt="Formation technique électrique">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p data-fr="Voir en grand" data-en="View larger">Voir en grand</p>
+                        </div>
+                    </div>
+                    <div class="gallery-badge">02</div>
+                    <div class="gallery-info">
+                        <h3 data-fr="Formation Technique" data-en="Technical Training">Formation Technique</h3>
+                        <p><i class="fas fa-image"></i> <span data-fr="Projet réalisé" data-en="Completed project">Projet réalisé</span></p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openModal('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop', 'Tests de Câbles')">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop" alt="Tests de câbles électriques">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p data-fr="Voir en grand" data-en="View larger">Voir en grand</p>
+                        </div>
+                    </div>
+                    <div class="gallery-badge">03</div>
+                    <div class="gallery-info">
+                        <h3 data-fr="Tests de Câbles" data-en="Cable Testing">Tests de Câbles</h3>
+                        <p><i class="fas fa-image"></i> <span data-fr="Projet réalisé" data-en="Completed project">Projet réalisé</span></p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openModal('https://images.unsplash.com/photo-1562408590-05e0d29e8eb8?w=600&h=400&fit=crop', 'Transformateurs')">
+                    <img src="https://images.unsplash.com/photo-1562408590-05e0d29e8eb8?w=600&h=400&fit=crop" alt="Transformateur électrique">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p data-fr="Voir en grand" data-en="View larger">Voir en grand</p>
+                        </div>
+                    </div>
+                    <div class="gallery-badge">04</div>
+                    <div class="gallery-info">
+                        <h3 data-fr="Transformateurs" data-en="Transformers">Transformateurs</h3>
+                        <p><i class="fas fa-image"></i> <span data-fr="Projet réalisé" data-en="Completed project">Projet réalisé</span></p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openModal('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=600&h=400&fit=crop', 'Maintenance Réseau')">
+                    <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=600&h=400&fit=crop" alt="Maintenance réseau électrique">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p data-fr="Voir en grand" data-en="View larger">Voir en grand</p>
+                        </div>
+                    </div>
+                    <div class="gallery-badge">05</div>
+                    <div class="gallery-info">
+                        <h3 data-fr="Maintenance Réseau" data-en="Network Maintenance">Maintenance Réseau</h3>
+                        <p><i class="fas fa-image"></i> <span data-fr="Projet réalisé" data-en="Completed project">Projet réalisé</span></p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openModal('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop', 'Certification')">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" alt="Certification installation">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <i class="fas fa-search-plus"></i>
+                            <p data-fr="Voir en grand" data-en="View larger">Voir en grand</p>
+                        </div>
+                    </div>
+                    <div class="gallery-badge">06</div>
+                    <div class="gallery-info">
+                        <h3 data-fr="Certification" data-en="Certification">Certification</h3>
+                        <p><i class="fas fa-image"></i> <span data-fr="Projet réalisé" data-en="Completed project">Projet réalisé</span></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-footer">
+                <div class="gallery-status">
+                    <i class="fas fa-circle status-dot"></i>
+                    <span data-fr="Plus de 100 projets réalisés avec succès" data-en="More than 100 successful projects">Plus de 100 projets réalisés avec succès</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Gallery -->
+    <div id="gallery-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <img id="modal-image" src="" alt="">
+            <div class="modal-info">
+                <h3 id="modal-title"></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-fr="Ils nous ont fait confiance" data-en="They trusted us">Ils nous ont fait confiance</h2>
+                <p class="section-subtitle" data-fr="Nous collaborons avec un large éventail d'acteurs" data-en="We collaborate with a wide range of actors">Nous collaborons avec un large éventail d'acteurs</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="clients-grid">
+                <div class="client-card">
+                    <div class="client-header blue-gradient">
+                        <div class="client-icon blue">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="client-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="client-content">
+                        <h3>SNEL</h3>
+                        <p data-fr="Formations et prestations de service chez SNEL" data-en="Training and service provision at SNEL">Formations et prestations de service chez SNEL</p>
+                        <h4 data-fr="Services fournis:" data-en="Services provided:">Services fournis:</h4>
+                        <ul>
+                            <li data-fr="Pré-localisation des défauts" data-en="Pre-fault location">Pré-localisation des défauts</li>
+                            <li data-fr="Normes d'exploitation" data-en="Operating standards">Normes d'exploitation</li>
+                            <li data-fr="Travaux en hauteurs" data-en="Work at height">Travaux en hauteurs</li>
+                            <li data-fr="Sécurisation compteurs" data-en="Meter security">Sécurisation compteurs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="client-card">
+                    <div class="client-header yellow-gradient">
+                        <div class="client-icon yellow">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="client-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="client-content">
+                        <h3>KIBALI GOLD LINE</h3>
+                        <p data-fr="Formations professionnelles pour KIBALI GOLD LINE" data-en="Professional training for KIBALI GOLD LINE">Formations professionnelles pour KIBALI GOLD LINE</p>
+                        <h4 data-fr="Services fournis:" data-en="Services provided:">Services fournis:</h4>
+                        <ul>
+                            <li data-fr="Normes d'exploitation" data-en="Operating standards">Normes d'exploitation</li>
+                            <li data-fr="Électricité & Sécurité" data-en="Electricity & Safety">Électricité & Sécurité</li>
+                            <li data-fr="Jonction câbles" data-en="Cable junction">Jonction câbles</li>
+                            <li data-fr="Formation continue" data-en="Continuous training">Formation continue</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="client-card">
+                    <div class="client-header green-gradient">
+                        <div class="client-icon green">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="client-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="client-content">
+                        <h3 data-fr="Ministère de l'Énergie" data-en="Ministry of Energy">Ministère de l'Énergie</h3>
+                        <p data-fr="Agrément du Ministère de l'Énergie" data-en="Approval from the Ministry of Energy">Agrément du Ministère de l'Énergie</p>
+                        <h4 data-fr="Services fournis:" data-en="Services provided:">Services fournis:</h4>
+                        <ul>
+                            <li data-fr="Agrément officiel" data-en="Official approval">Agrément officiel</li>
+                            <li data-fr="Prestataire certifié" data-en="Certified provider">Prestataire certifié</li>
+                            <li data-fr="Services techniques" data-en="Technical services">Services techniques</li>
+                            <li data-fr="Expertise reconnue" data-en="Recognized expertise">Expertise reconnue</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="partners-section">
+                <h3 data-fr="Nos Partenaires de Confiance" data-en="Our Trusted Partners">Nos Partenaires de Confiance</h3>
+                <div class="partners-grid">
+                    <div class="partner-item">
+                        <div class="partner-logo">
+                            <img src="https://customer-assets.emergentagent.com/job_e60fdd02-473b-4407-8278-0bfcc1c1b46a/artifacts/images/45323a82c3fe15b58ce14c2e3a244aac9333a782f06135c6a8af12131d1bf39b.jpg" alt="SNEL">
+                        </div>
+                        <span>SNEL</span>
+                    </div>
+                    <div class="partner-item">
+                        <div class="partner-logo">
+                            <img src="https://customer-assets.emergentagent.com/job_e60fdd02-473b-4407-8278-0bfcc1c1b46a/artifacts/images/ec12fe9abbcca2162ce06009aac9d71c282fc38c6836f92db12a2d81d55cab69.jpg" alt="Kibali Gold">
+                        </div>
+                        <span>Kibali Gold</span>
+                    </div>
+                    <div class="partner-item">
+                        <div class="partner-logo">
+                            <img src="https://customer-assets.emergentagent.com/job_e60fdd02-473b-4407-8278-0bfcc1c1b46a/artifacts/images/7fb4b58ca3715547a65a99fea5c932af2c18aaa37190e361a70ea3c0ee139dd4.jpg" alt="Ministère Énergie">
+                        </div>
+                        <span data-fr="Ministère Énergie" data-en="Energy Ministry">Ministère Énergie</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-section">
+                <div class="stat-item">
+                    <div class="stat-number red">100+</div>
+                    <div class="stat-label" data-fr="Projets Réalisés" data-en="Completed Projects">Projets Réalisés</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number blue">15+</div>
+                    <div class="stat-label" data-fr="Années d'Expérience" data-en="Years of Experience">Années d'Expérience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number green">50+</div>
+                    <div class="stat-label" data-fr="Clients Satisfaits" data-en="Satisfied Clients">Clients Satisfaits</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number yellow">24/7</div>
+                    <div class="stat-label" data-fr="Support Technique" data-en="Technical Support">Support Technique</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-fr="Contactez-nous" data-en="Contact Us">Contactez-nous</h2>
+                <p class="section-subtitle" data-fr="N'hésitez pas à nous contacter pour vos projets" data-en="Don't hesitate to contact us for your projects">N'hésitez pas à nous contacter pour vos projets</p>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-fr="Informations de Contact" data-en="Contact Information">Informations de Contact</h3>
+                    
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon red">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4 data-fr="Téléphone" data-en="Phone">Téléphone</h4>
+                                <p>+243 84 470 0551</p>
+                                <p>+243 82 518 6688</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon blue">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Email</h4>
+                                <p>services@suskillscompany.com</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon green">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4 data-fr="Adresse" data-en="Address">Adresse</h4>
+                                <p data-fr="Block E03, Camps Laurent Désiré Kabila. Q:CPA-Commune de Mont Ngafula, Kinshasa – République Démocratique du Congo" data-en="Block E03, Camps Laurent Désiré Kabila. Q:CPA-Commune de Mont Ngafula, Kinshasa – Democratic Republic of Congo">
+                                    Block E03, Camps Laurent Désiré Kabila<br>
+                                    Q:CPA-Commune de Mont Ngafula<br>
+                                    Kinshasa – République Démocratique du Congo
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-media">
+                        <h4 data-fr="Réseaux Sociaux" data-en="Social Networks">Réseaux Sociaux</h4>
+                        <div class="social-links">
+                            <a href="https://wa.me/243844700551" target="_blank" class="social-link green">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="https://wa.me/243825186688" target="_blank" class="social-link green">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" class="social-link blue">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p data-fr="Localisation" data-en="Location">Localisation</p>
+                            <small>Mont Ngafula, Kinshasa</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <div class="form-card">
+                        <div class="form-header">
+                            <h3 data-fr="Envoyez-nous un message" data-en="Send us a message">Envoyez-nous un message</h3>
+                        </div>
+                        <form id="contact-form" onsubmit="submitForm(event)">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label data-fr="Nom complet *" data-en="Full name *">Nom complet *</label>
+                                    <input type="text" name="name" required placeholder="Votre nom">
+                                </div>
+                                <div class="form-group">
+                                    <label data-fr="Téléphone" data-en="Phone">Téléphone</label>
+                                    <input type="tel" name="phone" placeholder="+243 XXX XXX XXX">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" name="email" required placeholder="votre@email.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label data-fr="Sujet" data-en="Subject">Sujet</label>
+                                <input type="text" name="subject" placeholder="Objet de votre message">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label data-fr="Message *" data-en="Message *">Message *</label>
+                                <textarea name="message" required rows="5" placeholder="Décrivez votre projet ou votre demande..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-button">
+                                <i class="fas fa-paper-plane"></i>
+                                <span data-fr="Envoyer le message" data-en="Send message">Envoyer le message</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <h3>STEP UP SKILLS</h3>
+                            <p data-fr="Spécialistes en électricité et formation professionnelle. Votre partenaire de confiance pour tous vos projets électriques." data-en="Specialists in electricity and professional training. Your trusted partner for all your electrical projects.">
+                                Spécialistes en électricité et formation professionnelle. Votre partenaire de confiance pour tous vos projets électriques.
+                            </p>
+                        </div>
+                        
+                        <div class="footer-registration">
+                            <p>RCCM: CD/KIN/RCCM/16-B-8914</p>
+                            <p>ID.NAT: 01-F4300-N09045C</p>
+                        </div>
+
+                        <div class="footer-social">
+                            <a href="https://wa.me/243844700551" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://wa.me/243825186688" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4 data-fr="Liens Rapides" data-en="Quick Links">Liens Rapides</h4>
+                        <ul>
+                            <li><a href="#hero" data-fr="Accueil" data-en="Home">Accueil</a></li>
+                            <li><a href="#about" data-fr="À Propos" data-en="About">À Propos</a></li>
+                            <li><a href="#services" data-fr="Services" data-en="Services">Services</a></li>
+                            <li><a href="#gallery" data-fr="Galerie" data-en="Gallery">Galerie</a></li>
+                            <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4 data-fr="Nos Services" data-en="Our Services">Nos Services</h4>
+                        <ul>
+                            <li data-fr="Services & Tests" data-en="Services & Tests">Services & Tests</li>
+                            <li data-fr="Formation Professionnelle" data-en="Professional Training">Formation Professionnelle</li>
+                            <li data-fr="Vente d'Équipements" data-en="Equipment Sales">Vente d'Équipements</li>
+                            <li data-fr="Certification" data-en="Certification">Certification</li>
+                            <li data-fr="Maintenance" data-en="Maintenance">Maintenance</li>
+                            <li data-fr="Support 24/7" data-en="24/7 Support">Support 24/7</li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <div class="footer-contact">
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <p>+243 84 470 0551</p>
+                                    <p>+243 82 518 6688</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <p>services@suskillscompany.com</p>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <p>Block E03, Camps Laurent Désiré Kabila<br>Mont Ngafula, Kinshasa - RDC</p>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-external-link-alt"></i>
+                                <a href="http://www.suskills.com" target="_blank">www.suskills.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        <p>© 2024 <span data-fr="Step Up Skills SARL" data-en="Step Up Skills SARL">Step Up Skills SARL</span>. <span data-fr="Tous droits réservés" data-en="All rights reserved">Tous droits réservés</span>.</p>
+                    </div>
+                    <div class="footer-status">
+                        <span data-fr="Entreprise privée certifiée" data-en="Certified private company">Entreprise privée certifiée</span>
+                        <i class="fas fa-circle status-dot"></i>
+                        <span data-fr="Services disponibles 24h/7j" data-en="Services available 24/7">Services disponibles 24h/7j</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span id="toast-message"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
